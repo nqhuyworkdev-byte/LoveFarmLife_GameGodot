@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://v46muyt76fw"]
+
+[ext_resource type="Script" uid="uid://cin0lvpllqhwd" path="res://occlusion_fade.gd" id="1_33cld"]
+[ext_resource type="Texture2D" uid="uid://db5pkb8qrjx6m" path="res://assets/environment/decorations/trees/tree_apple.png" id="1_o5g6e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r6wkp"]
+size = Vector2(386, 161)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o5g6e"]
+size = Vector2(969, 899)
+
+[node name="TreeApple" type="StaticBody2D" unique_id=103396293]
+script = ExtResource("1_33cld")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1186578606]
+position = Vector2(28, -349)
+scale = Vector2(1, 0.8818598)
+texture = ExtResource("1_o5g6e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=202390905]
+position = Vector2(7, 48.5)
+shape = SubResource("RectangleShape2D_r6wkp")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1734460515]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=690550922]
+position = Vector2(31.5, -442.5)
+shape = SubResource("RectangleShape2D_o5g6e")

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://rs25nus7yp11"]
+
+[ext_resource type="Texture2D" uid="uid://irm5h0wc8y1n" path="res://assets/environment/decorations/trees/tree_forest.png" id="1_dkqwa"]
+[ext_resource type="Script" uid="uid://cin0lvpllqhwd" path="res://occlusion_fade.gd" id="1_frfte"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r6wkp"]
+size = Vector2(868, 260.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dkqwa"]
+size = Vector2(1203, 869)
+
+[node name="TreeForest" type="StaticBody2D" unique_id=103396293]
+script = ExtResource("1_frfte")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1186578606]
+position = Vector2(3, -324.00003)
+scale = Vector2(1, 0.8818598)
+texture = ExtResource("1_dkqwa")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=202390905]
+position = Vector2(-18, 79)
+shape = SubResource("RectangleShape2D_r6wkp")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1031462807]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=418655841]
+position = Vector2(-0.5, -442.5)
+shape = SubResource("RectangleShape2D_dkqwa")
