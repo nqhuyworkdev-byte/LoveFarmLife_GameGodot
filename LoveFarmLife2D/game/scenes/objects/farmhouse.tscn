@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://d2u0gh0onec1p"]
+
+[ext_resource type="Script" uid="uid://dqsvovcdhaui5" path="res://scripts/world/farmhouse.gd" id="1_lh3cv"]
+[ext_resource type="Texture2D" uid="uid://bsyt0m8ehcum8" path="res://assets/environment/buildings/farmhouse.png" id="1_wypbl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wypbl"]
+size = Vector2(1050, 700)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lh3cv"]
+size = Vector2(492, 266)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jpyye"]
+size = Vector2(492, 266)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8u8rn"]
+size = Vector2(428, 182)
+
+[node name="Farmhouse" type="StaticBody2D" unique_id=1910014195]
+y_sort_enabled = true
+script = ExtResource("1_lh3cv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=682089029]
+position = Vector2(0, -603)
+texture = ExtResource("1_wypbl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1739646577]
+position = Vector2(0, -650)
+shape = SubResource("RectangleShape2D_wypbl")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1417822056]
+position = Vector2(-254, -158)
+shape = SubResource("RectangleShape2D_lh3cv")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=17425114]
+position = Vector2(239.5, -157.5)
+shape = SubResource("RectangleShape2D_jpyye")
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=1665601909]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=447357966]
+position = Vector2(0, -94)
+shape = SubResource("RectangleShape2D_8u8rn")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=954077908]
+
+[node name="InteractionPrompt" type="Label" parent="CanvasLayer" unique_id=1722315537]
+visible = false
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Nhấn E để vào nhà"
+horizontal_alignment = 1
+vertical_alignment = 1

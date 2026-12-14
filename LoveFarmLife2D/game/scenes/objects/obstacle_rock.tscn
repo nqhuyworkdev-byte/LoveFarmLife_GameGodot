@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cjuyk4nkfslof"]
+
+[ext_resource type="Texture2D" uid="uid://bpy1bd0hxyt3d" path="res://assets/environment/rock_obstacle.png" id="1_4pxio"]
+[ext_resource type="Script" uid="uid://cin0lvpllqhwd" path="res://occlusion_fade.gd" id="1_b8114"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jpyye"]
+size = Vector2(367, 94)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4pxio"]
+size = Vector2(365, 291)
+
+[node name="ObstacleRock" type="StaticBody2D" unique_id=107123752]
+y_sort_enabled = true
+script = ExtResource("1_b8114")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=879790933]
+position = Vector2(1.5, -40)
+shape = SubResource("RectangleShape2D_jpyye")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=367661168]
+position = Vector2(0, -180)
+texture = ExtResource("1_4pxio")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1521521121]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=369256260]
+position = Vector2(2.5, -225.5)
+shape = SubResource("RectangleShape2D_4pxio")
